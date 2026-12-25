@@ -140,6 +140,7 @@
 | ------- | ------- |
 | [0050-powx-n](https://github.com/Tofikoabdu1/A2SV_Solved_Questions/tree/main/0050-powx-n/) | Medium |
 | [0069-sqrtx](https://github.com/Tofikoabdu1/A2SV_Solved_Questions/tree/main/0069-sqrtx/) | Easy |
+| [0342-power-of-four](https://github.com/Tofikoabdu1/A2SV_Solved_Questions/tree/main/0342-power-of-four/) | Easy |
 | [0390-elimination-game](https://github.com/Tofikoabdu1/A2SV_Solved_Questions/tree/main/0390-elimination-game/) | Medium |
 | [0486-predict-the-winner](https://github.com/Tofikoabdu1/A2SV_Solved_Questions/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/Tofikoabdu1/A2SV_Solved_Questions/tree/main/0509-fibonacci-number/) | Easy |
@@ -222,6 +223,7 @@
 | ------- | ------- |
 | [0050-powx-n](https://github.com/Tofikoabdu1/A2SV_Solved_Questions/tree/main/0050-powx-n/) | Medium |
 | [0206-reverse-linked-list](https://github.com/Tofikoabdu1/A2SV_Solved_Questions/tree/main/0206-reverse-linked-list/) | Easy |
+| [0342-power-of-four](https://github.com/Tofikoabdu1/A2SV_Solved_Questions/tree/main/0342-power-of-four/) | Easy |
 | [0390-elimination-game](https://github.com/Tofikoabdu1/A2SV_Solved_Questions/tree/main/0390-elimination-game/) | Medium |
 | [0394-decode-string](https://github.com/Tofikoabdu1/A2SV_Solved_Questions/tree/main/0394-decode-string/) | Medium |
 | [0486-predict-the-winner](https://github.com/Tofikoabdu1/A2SV_Solved_Questions/tree/main/0486-predict-the-winner/) | Medium |
@@ -315,6 +317,7 @@
 | ------- | ------- |
 | [0090-subsets-ii](https://github.com/Tofikoabdu1/A2SV_Solved_Questions/tree/main/0090-subsets-ii/) | Medium |
 | [0338-counting-bits](https://github.com/Tofikoabdu1/A2SV_Solved_Questions/tree/main/0338-counting-bits/) | Easy |
+| [0342-power-of-four](https://github.com/Tofikoabdu1/A2SV_Solved_Questions/tree/main/0342-power-of-four/) | Easy |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Tofikoabdu1/A2SV_Solved_Questions/tree/main/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
